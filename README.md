@@ -27,9 +27,9 @@ Codex hooks are in `~/.codex/hooks.json`; Claude hooks are in `~/.claude/setting
 
 The test app is ad-hoc signed, **not Developer ID signed or notarized**. macOS may require an explicit user decision to open a downloaded test app. Do not disable Gatekeeper. Building locally from reviewed source is another option.
 
-## First test with your brother
+## First test
 
-Use a temporary empty project, then ask his agent to:
+Use a temporary empty project, then ask the agent to:
 
 - Run `pwd` and `ls`.
 - Create `timeline-test.txt` containing `test`.
@@ -84,4 +84,4 @@ No Swift packages or npm packages are downloaded. Test installation uses tempora
 
 ## License and release status
 
-No public license has been chosen yet. Choose an appropriate license before a public release. The sources are extracted/adapted from the author's own Ragnarok code; no SwiftTerm or other third-party implementation is bundled. Building and packaging locally does not publish to GitHub.
+The source is public, but no license has been chosen yet, so no permission to reuse it is given. The sources are extracted/adapted from the author's own Ragnarok code; no SwiftTerm or other third-party implementation is bundled. Building and packaging locally does not publish to GitHub.
